@@ -1,0 +1,26 @@
+{
+  "demand": {
+    "XGBoost": {
+      "MAE": 49.4,
+      "RMSE": 66.85,
+      "MAPE_pct": 0.53
+    },
+    "Baseline": {
+      "MAE": 389.61,
+      "RMSE": 514.48,
+      "MAPE_pct": 4.25
+    }
+  },
+  "wind": {
+    "XGBoost": {
+      "MAE": 66.68,
+      "RMSE": 99.93,
+      "MAPE_pct": 5.64
+    },
+    "Baseline": {
+      "MAE": 289.65,
+      "RMSE": 399.81,
+      "MAPE_pct": 24.35
+    }
+  }
+}
